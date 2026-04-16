@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dra. Susane Dreher — Especialista em estética dental em Porto Alegre. Clareamento, lentes de contato dental, harmonização orofacial e implantes." />
+  <title>Dra. Susane Dreher — Estética Dental</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =============================================
+       NAVBAR
+  ============================================= -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+    <div class="navbar__inner">
+
+      <a class="navbar__logo" href="#" id="navbar-logo">
+        <!-- Preenchido via JS -->
+      </a>
+
+      <!-- Botão WhatsApp (desktop) -->
+      <a class="navbar__cta" id="navbar-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Agendar consulta pelo WhatsApp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Agendar
+      </a>
+
+      <!-- Hamburguer (mobile) -->
+      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="navbar__mobile-menu" id="mobile-menu" role="menu">
+      <a href="#sobre" role="menuitem">Sobre</a>
+      <a href="#servicos" role="menuitem">Serviços</a>
+      <a href="#resultados" role="menuitem">Resultados</a>
+      <a href="#" id="mobile-whatsapp" role="menuitem">Agendar pelo WhatsApp</a>
+    </div>
+  </nav>
+
+
+  <!-- =============================================
+       HERO
+  ============================================= -->
+  <section class="hero" aria-label="Apresentação">
+    <div class="hero__bg" id="hero-bg" role="img" aria-label="Foto de fundo do consultório"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="hero__content-inner">
+
+        <h1 class="hero__title fade-in" id="hero-title">
+          <!-- Preenchido via JS -->
+        </h1>
+
+        <div class="hero__divider fade-in fade-in-delay-2" aria-hidden="true"></div>
+
+        <p class="hero__subtitle fade-in fade-in-delay-2">
+          Especialista em estética dental — sorrisos que transformam
+        </p>
+
+        <p class="hero__text fade-in fade-in-delay-3">
+          Atendimento personalizado com foco em resultado estético e naturalidade. Agende sua avaliação e dê o primeiro passo para o sorriso que você merece.
+        </p>
+
+        <div class="hero__buttons fade-in fade-in-delay-4">
+          <a class="btn-primary" id="hero-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Agendar consulta pelo WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Agendar pelo WhatsApp
+          </a>
+
+          <a class="btn-secondary" href="#resultados" aria-label="Ver resultados de antes e depois">
+            Ver resultados →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SOBRE
+  ============================================= -->
+  <section class="sobre" id="sobre" aria-label="Sobre a doutora">
+    <div class="sobre__inner">
+
+      <!-- Coluna da foto -->
+      <div class="sobre__foto-wrap fade-in">
+        <img
+          class="sobre__foto"
+          id="sobre-foto"
+          src="assets/drsusane.png"
+          alt=""
+          onerror="this.style.display='none'; document.getElementById('sobre-placeholder').style.display='flex';"
+        />
+        <div class="sobre__foto-placeholder" id="sobre-placeholder" aria-hidden="true">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#c9a96e" stroke-width="1.2" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+          </svg>
+          <p>Foto da doutora</p>
+        </div>
+      </div>
+
+      <!-- Coluna do texto -->
+      <div class="sobre__texto-col">
+        <span class="sobre__label fade-in">Sobre a doutora</span>
+        <h2 class="sobre__titulo fade-in fade-in-delay-1" id="sobre-titulo">
+          <!-- Preenchido via JS -->
+        </h2>
+
+        <div class="sobre__texto fade-in fade-in-delay-2">
+          <p>
+            Com anos de experiência dedicados à odontologia estética, meu trabalho vai além do tratamento — é sobre devolver confiança e bem-estar através de um sorriso que representa quem você é.
+          </p>
+          <p>
+            Cada paciente recebe atenção individualizada, com diagnóstico criterioso e plano de tratamento pensado para resultados naturais e duradouros.
+          </p>
+          <p>
+            Porque um sorriso bonito não é luxo. É qualidade de vida.
+          </p>
+        </div>
+
+        <div class="sobre__badge fade-in fade-in-delay-3">
+          <span class="sobre__badge-dot" aria-hidden="true"></span>
+          <span id="sobre-cro"><!-- Preenchido via JS --></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SERVIÇOS
+  ============================================= -->
+  <section class="servicos" id="servicos" aria-label="Serviços oferecidos">
+    <div class="section-header">
+      <span class="section-label fade-in">Especialidades</span>
+      <h2 class="section-title fade-in fade-in-delay-1">O que posso fazer pelo seu sorriso</h2>
+      <p class="section-subtitle fade-in fade-in-delay-2">Tratamentos personalizados com técnica avançada e foco em resultados naturais.</p>
+    </div>
+
+    <div class="servicos__grid">
+
+      <!-- Card 1 — Clareamento Dental -->
+      <article class="servico-card fade-in" aria-label="Clareamento Dental">
+        <div class="servico-card__icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <line x1="12" y1="2" x2="12" y2="4"/>
+            <line x1="12" y1="20" x2="12" y2="22"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="2" y1="12" x2="4" y2="12"/>
+            <line x1="20" y1="12" x2="22" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </div>
+        <h3 class="servico-card__titulo">Clareamento Dental</h3>
+        <p class="servico-card__desc">Dentes até 8 tons mais claros com segurança e resultado duradouro.</p>
+      </article>
+
+      <!-- Card 2 — Lentes de Contato Dental -->
+      <article class="servico-card fade-in fade-in-delay-1" aria-label="Lentes de Contato Dental">
+        <div class="servico-card__icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+            <line x1="12" y1="2" x2="12" y2="22"/>
+            <line x1="2" y1="8.5" x2="22" y2="8.5"/>
+          </svg>
+        </div>
+        <h3 class="servico-card__titulo">Lentes de Contato Dental</h3>
+        <p class="servico-card__desc">Facetas ultrafinas que corrigem forma, cor e proporção do sorriso.</p>
+      </article>
+
+      <!-- Card 3 — Harmonização Orofacial -->
+      <article class="servico-card fade-in fade-in-delay-2" aria-label="Harmonização Orofacial">
+        <div class="servico-card__icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+            <line x1="9" y1="9" x2="9.01" y2="9"/>
+            <line x1="15" y1="9" x2="15.01" y2="9"/>
+          </svg>
+        </div>
+        <h3 class="servico-card__titulo">Harmonização Orofacial</h3>
+        <p class="servico-card__desc">Equilíbrio facial com procedimentos minimamente invasivos e resultado natural.</p>
+      </article>
+
+      <!-- Card 4 — Implante Dental -->
+      <article class="servico-card fade-in fade-in-delay-3" aria-label="Implante Dental">
+        <div class="servico-card__icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2C8.5 2 6 4.5 6 7c0 1.5.5 2.5 1 3.5L8 22h8l1-11.5c.5-1 1-2 1-3.5 0-2.5-2.5-5-6-5z"/>
+            <line x1="9" y1="12" x2="15" y2="12"/>
+          </svg>
+        </div>
+        <h3 class="servico-card__titulo">Implante Dental</h3>
+        <p class="servico-card__desc">Reposição permanente do dente perdido com função e estética completas.</p>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       ANTES E DEPOIS
+  ============================================= -->
+  <section class="resultados" id="resultados" aria-label="Antes e depois — resultados">
+    <div class="section-header">
+      <span class="section-label fade-in">Transformações reais</span>
+      <h2 class="section-title fade-in fade-in-delay-1">Resultados que falam por si</h2>
+      <p class="section-subtitle fade-in fade-in-delay-2">
+        Cada sorriso é único. Veja como a estética dental transforma não só os dentes, mas a confiança de quem sorri.
+      </p>
+    </div>
+
+    <div class="resultados__cards" role="list">
+
+      <!-- Card resultado 1 -->
+      <article class="resultado-card fade-in" role="listitem" aria-label="Caso 1: Lentes de Contato Dental">
+        <div class="resultado-card__fotos">
+          <div class="resultado-foto resultado-foto--antes" aria-label="Foto antes do tratamento">
+            <img src="assets/lente.jpg" alt="Antes — Lentes de Contato Dental" />
+            <span class="resultado-foto__label">Antes</span>
+          </div>
+          <div class="resultado-foto resultado-foto--depois" aria-label="Foto depois do tratamento">
+            <img src="assets/lente.jpg" alt="Depois — Lentes de Contato Dental" />
+            <span class="resultado-foto__label">Depois</span>
+          </div>
+        </div>
+        <div class="resultado-card__legenda">
+          <p><strong>Lentes de contato dental</strong> — resultado imediato</p>
+        </div>
+      </article>
+
+      <!-- Card resultado 2 -->
+      <article class="resultado-card fade-in fade-in-delay-1" role="listitem" aria-label="Caso 2: Clareamento Dental">
+        <div class="resultado-card__fotos">
+          <div class="resultado-foto resultado-foto--antes" aria-label="Foto antes do tratamento">
+            <img src="assets/clareamento.jpg" alt="Antes — Clareamento Dental" />
+            <span class="resultado-foto__label">Antes</span>
+          </div>
+          <div class="resultado-foto resultado-foto--depois" aria-label="Foto depois do tratamento">
+            <img src="assets/clareamento.jpg" alt="Depois — Clareamento Dental" />
+            <span class="resultado-foto__label">Depois</span>
+          </div>
+        </div>
+        <div class="resultado-card__legenda">
+          <p><strong>Clareamento dental</strong> — resultado em 1 sessão</p>
+        </div>
+      </article>
+
+      <!-- Card resultado 3 -->
+      <article class="resultado-card fade-in fade-in-delay-2" role="listitem" aria-label="Caso 3: Implante Dental">
+        <div class="resultado-card__fotos">
+          <div class="resultado-foto resultado-foto--antes" aria-label="Foto antes do tratamento">
+            <img src="assets/implante.jpg" alt="Antes — Implante Dental" />
+            <span class="resultado-foto__label">Antes</span>
+          </div>
+          <div class="resultado-foto resultado-foto--depois" aria-label="Foto depois do tratamento">
+            <img src="assets/implante.jpg" alt="Depois — Implante Dental" />
+            <span class="resultado-foto__label">Depois</span>
+          </div>
+        </div>
+        <div class="resultado-card__legenda">
+          <p><strong>Implante dental</strong> — resultado definitivo</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       CTA FINAL
+  ============================================= -->
+  <section class="cta-final" aria-label="Chamada para ação — agendar consulta">
+    <div class="cta-final__inner">
+      <span class="cta-final__tag fade-in">PRONTA PARA COMEÇAR?</span>
+      <h2 class="cta-final__titulo fade-in fade-in-delay-1">Agende sua avaliação hoje</h2>
+      <p class="cta-final__subtitulo fade-in fade-in-delay-2">
+        Uma conversa rápida é suficiente para entender o que o seu sorriso precisa.
+      </p>
+      <div class="cta-final__buttons fade-in fade-in-delay-3">
+        <a class="btn-gold" id="cta-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp com a doutora">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       RODAPÉ
+  ============================================= -->
+  <footer class="footer" role="contentinfo" aria-label="Rodapé">
+    <p class="footer__nome" id="footer-nome"><!-- Preenchido via JS --></p>
+    <p class="footer__cro" id="footer-cro"><!-- Preenchido via JS --></p>
+    <p class="footer__especialidade">Dentista especialista em estética dental</p>
+
+    <a class="footer__whatsapp" id="footer-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+      WhatsApp
+    </a>
+
+    <div class="footer__divider" aria-hidden="true"></div>
+    <p class="footer__copy">© 2025 — Todos os direitos reservados</p>
+  </footer>
+
+
+  <!-- Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
