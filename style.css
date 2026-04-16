@@ -823,10 +823,50 @@ a {
     display: flex;
   }
 
+  /* Hero */
+  .hero {
+    min-height: 100vh;
+  }
+
+  .hero__overlay {
+    background: rgba(0, 0, 0, 0.55);
+  }
+
+  .hero__content {
+    padding: 100px 24px 64px;
+    text-align: left;
+  }
+
   .hero__content-inner {
     max-width: 100%;
   }
 
+  .hero__title {
+    font-size: 2.2rem;
+    white-space: normal;
+  }
+
+  .hero__subtitle {
+    font-size: 1rem;
+  }
+
+  .hero__text {
+    font-size: 0.9rem;
+  }
+
+  .hero__buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .hero__buttons .btn-primary,
+  .hero__buttons .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Sobre */
   .sobre__inner {
     grid-template-columns: 1fr;
     gap: 48px;
@@ -838,55 +878,32 @@ a {
     height: 380px;
   }
 
-  .sobre__foto-accent {
-    display: none;
-  }
-
+  /* Serviços — coluna única */
   .servicos__grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     gap: 16px;
   }
 
-  /* Scroll horizontal para os cards de resultado no mobile */
+  /* Antes e Depois — cards empilhados, placeholders lado a lado */
   .resultados__cards {
-    grid-template-columns: repeat(3, 82vw);
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    overflow-x: visible;
   }
 
   .resultado-card {
-    scroll-snap-align: start;
+    width: 100%;
   }
 
-  .resultados__cards::-webkit-scrollbar {
-    height: 4px;
+  .resultado-card__fotos {
+    display: flex;
+    flex-direction: row;
   }
 
-  .resultados__cards::-webkit-scrollbar-track {
-    background: var(--border);
-    border-radius: 4px;
-  }
-
-  .resultados__cards::-webkit-scrollbar-thumb {
-    background: var(--gold);
-    border-radius: 4px;
-  }
-}
-
-@media (max-width: 480px) {
-  .servicos__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero__buttons {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .cta-final__buttons {
-    flex-direction: column;
-    align-items: center;
+  .resultado-foto {
+    width: 50%;
+    height: 200px;
+    flex-shrink: 0;
   }
 }
